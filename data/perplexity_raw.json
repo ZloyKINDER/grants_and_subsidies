@@ -1,0 +1,356 @@
+{
+    "id": "d546cb20-0808-4aef-b3c6-ea72bfa9b7fe",
+    "model": "sonar-pro",
+    "created": 1758795424,
+    "usage": {
+        "prompt_tokens": 81,
+        "completion_tokens": 1794,
+        "total_tokens": 1875,
+        "search_context_size": "low",
+        "cost": {
+            "input_tokens_cost": 0.0,
+            "output_tokens_cost": 0.027,
+            "request_cost": 0.006,
+            "total_cost": 0.033
+        }
+    },
+    "citations": [
+        "https://minobrnauki.gov.ru/grants/grants/",
+        "https://xn--80afcdbalict6afooklqi5o.xn--p1ai/public/api/v1/file/get-document?filename=1250b936-c989-4bef-b71e-855940269677.pdf",
+        "https://t-j.ru/list/science-grants/",
+        "https://frpm.ru/wp-content/uploads/2021/08/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_%D0%B2_%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B5_%D0%91%D1%80%D0%BE%D1%88%D1%8E%D1%80%D0%B0_PDF_260918_1.pdf",
+        "https://rscf.ru/contests/",
+        "https://goodstartup.ru/blog_spisokgrantov",
+        "https://xn--80afcdbalict6afooklqi5o.xn--p1ai",
+        "https://ivfrt.ru/upload/iblock/751/bc5e6no4prryvg6lljip35vjj0yuu22p/%D0%92%D0%B5%D0%BD%D1%87%D1%83%D1%80%D0%BD%D1%8B%D0%B8%CC%86%20%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%20%E2%80%93%202024.pdf",
+        "https://minobrnauki.gov.ru/press-center/announcements/76359/",
+        "https://nkibrics.ru/posts/show/623ae2d06272690691ab0100",
+        "https://iptmuran.ru/grants-all/",
+        "https://www.rea.ru/~file/110433/344_%D0%A8%D0%B0%D0%B3+%D0%B2+%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B5+1+%D1%82%D0%BE%D0%BC_%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB.pdf",
+        "https://grants.extech.ru",
+        "https://xn--80afcdbalict6afooklqi5o.xn--p1ai/public/api/v1/file/get-document?filename=c5b587ad-d6e6-4019-b4c0-ceef6094b9f5",
+        "https://fnac.center/dejstvuyushhie-granty-i-konkursy/",
+        "https://m.minobrnauki.gov.ru/grants/grants/?ELEMENT_ID=24228",
+        "https://vsekonkursy.ru/konkurs-molodye-uchenye-3-0.html",
+        "https://www.nstu.ru/announcements/news_more?idnews=137745",
+        "https://elcode.ru/service/news/daydjest-novostey-zakonodatelstva/startoval-otbor-na-poluchenie-grantov-v-ramkah-nac",
+        "https://www.dvfu.ru/science/grants/grants-ftp/granty_na_provedenie_nauchnykh_issledovaniy_sovmestno_s_organizatsiyami_stran_briks_v_ramkakh_obespecheniya_realizatsii_programmy_dvukh_i_mnogostoronnego_nauchno_tekhnologicheskogo_vzaimodeystviya/",
+        "https://vsekonkursy.ru/granty-2019",
+        "https://edubiotech.ru/news/91391.html",
+        "https://igmapo.ru/nauka/granty",
+        "https://nkibrics.ru/posts/show/644bc02e62726945fa8c0200",
+        "https://etu.ru/ru/nauchnaya-i-innovacionnaya-deyatelnost/konkursy-granty/",
+        "https://research.spbstu.ru/grants/konkurs_grants_sng_25_075_61691_1_0187_2025/",
+        "https://fncdv.ru/nauchnaya-deyatelnost/konkursy-granty/",
+        "http://www.projects.innovbusiness.ru/PressReleaseprojects/PressReleaseList.asp?siteid=324",
+        "https://mgavm.ru/nauka/granty-konkursy/",
+        "https://www.sechenov.ru/univers/structure/department/otdel-upravleniya-innovatsionnoy-deyatelnostyu/fonds/rossiyskie.php",
+        "https://www.susu.ru/ru/science/research/aktualnye-konkursy-i-granty-na-nauku",
+        "http://www.inter.timacad.ru/press-center/news/priem-inostrantsev-na-obuchenie-v-timiryazevku/?ELEMENT_ID=2375",
+        "https://fpprt.ru/2025/mamy-predprinimateli-mogut-poborotsya-za-grant-v-razmere-500-tysyach-rublej-na-sozdanie-kosmeticheskogo-brenda/",
+        "https://www.bsu.ru/news/26091/",
+        "https://szgmu.ru/rus/m/8812/",
+        "https://www.youtube.com/watch?v=7fLGFotLfWc",
+        "https://research.spbstu.ru/grants/konkurs_shos_2025_shifr_25_075_61691_1_0120/",
+        "https://www.biocodexmicrobiotafoundation.com/national-research-grant/call-projects-russia",
+        "https://megagrant.ru/media/news/opredeleny-pobediteli-desyatogo-konkursa-programmy-megagrantov/",
+        "https://www.rfbr.ru/contests/announces/1936"
+    ],
+    "search_results": [
+        {
+            "title": "Гранты и стипендии",
+            "url": "https://minobrnauki.gov.ru/grants/grants/",
+            "date": "2025-09-01",
+            "last_updated": "2025-09-21",
+            "snippet": ""
+        },
+        {
+            "title": "[PDF] П Р О Т О К О Л - Президентские гранты",
+            "url": "https://xn--80afcdbalict6afooklqi5o.xn--p1ai/public/api/v1/file/get-document?filename=1250b936-c989-4bef-b71e-855940269677.pdf",
+            "date": "2019-10-14",
+            "last_updated": "2025-09-24",
+            "snippet": "... области культуры и искусства»;. 70 баллов – для заявок по направлениям «поддержка проектов в области науки, образования, просвещения» и ..."
+        },
+        {
+            "title": "8 российских грантов, которые может получить ученый - Т—Ж",
+            "url": "https://t-j.ru/list/science-grants/",
+            "date": "2025-07-18",
+            "last_updated": "2025-09-24",
+            "snippet": ""
+        },
+        {
+            "title": "[PDF] Искусственный интеллект в российской медицине: системы ...",
+            "url": "https://frpm.ru/wp-content/uploads/2021/08/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_%D0%B2_%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B5_%D0%91%D1%80%D0%BE%D1%88%D1%8E%D1%80%D0%B0_PDF_260918_1.pdf",
+            "date": null,
+            "last_updated": "2024-02-28",
+            "snippet": "Врачебно-цифровая система с использованием AI может быть массовым инструментом при самопомощи, управляемой врачами, с учётом прогноза траектории здоровья и ..."
+        },
+        {
+            "title": "Конкурсы",
+            "url": "https://rscf.ru/contests/",
+            "date": "2025-08-31",
+            "last_updated": "2025-09-24",
+            "snippet": ""
+        },
+        {
+            "title": "Список грантов",
+            "url": "https://goodstartup.ru/blog_spisokgrantov",
+            "date": null,
+            "last_updated": "2025-03-28",
+            "snippet": ""
+        },
+        {
+            "title": "Президентские гранты",
+            "url": "https://xn--80afcdbalict6afooklqi5o.xn--p1ai",
+            "date": "2025-09-01",
+            "last_updated": "2025-09-21",
+            "snippet": ""
+        },
+        {
+            "title": "[PDF] Венчурный сборник – 2024",
+            "url": "https://ivfrt.ru/upload/iblock/751/bc5e6no4prryvg6lljip35vjj0yuu22p/%D0%92%D0%B5%D0%BD%D1%87%D1%83%D1%80%D0%BD%D1%8B%D0%B8%CC%86%20%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%20%E2%80%93%202024.pdf",
+            "date": null,
+            "last_updated": "2025-02-26",
+            "snippet": "Р75. XVIII. Российский венчурный форум. «Технологическое предпринимательство: пространство высших компетенций»: сборник материалов / Сост.: Р.Ш. Ахмадиева, ..."
+        },
+        {
+            "title": "Грантовый конкурс на крупные научные проекты",
+            "url": "https://minobrnauki.gov.ru/press-center/announcements/76359/",
+            "date": null,
+            "last_updated": "2025-09-25",
+            "snippet": "# Грантовый конкурс на крупные научные проекты\n\nМинобрнауки России объявляет старт конкурсного отбора на предоставление грантов для проведения крупных научных проектов по приоритетным направлениям научно-технологического развития в 2024–2026 годах. Прием заявок продлится до 18 января* включительно.\n..."
+        },
+        {
+            "title": "Гранты Минобрнауки РФ для стран БРИКС",
+            "url": "https://nkibrics.ru/posts/show/623ae2d06272690691ab0100",
+            "date": "2022-03-23",
+            "last_updated": "2025-07-16",
+            "snippet": "# Гранты Минобрнауки РФ для стран БРИКС\n\n**Министерство науки и высшего образования сообщает о проведении конкурсного отбора на предоставление грантов в области науки в форме субсидий из федерального бюджета на обеспечение проведения научных исследований российскими научными организациями и вузами с..."
+        },
+        {
+            "title": "Все гранты и программы поддержки",
+            "url": "https://iptmuran.ru/grants-all/",
+            "date": "2025-08-13",
+            "last_updated": "2025-08-21",
+            "snippet": ""
+        },
+        {
+            "title": "[PDF] ИСКУССТВЕННЫЙ ИНТЕЛЛЕКТ И ЦИФРОВАЯ ЭКОНОМИКА ...",
+            "url": "https://www.rea.ru/~file/110433/344_%D0%A8%D0%B0%D0%B3+%D0%B2+%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B5+1+%D1%82%D0%BE%D0%BC_%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB.pdf",
+            "date": "2000-01-01",
+            "last_updated": "2025-09-11",
+            "snippet": "Сборник содержит материалы, которые были подготовлены участниками VI Международного научного форума «Шаг в будущее: искусственный интеллект и цифровая ..."
+        },
+        {
+            "title": "Минобрнауки России. Конкурсный отбор на получение ...",
+            "url": "https://grants.extech.ru",
+            "date": "2025-04-30",
+            "last_updated": "2025-09-25",
+            "snippet": ""
+        },
+        {
+            "title": "[PDF] П Р О Т О К О Л - Президентские гранты",
+            "url": "https://xn--80afcdbalict6afooklqi5o.xn--p1ai/public/api/v1/file/get-document?filename=c5b587ad-d6e6-4019-b4c0-ceef6094b9f5",
+            "date": "2021-06-11",
+            "last_updated": "2025-09-25",
+            "snippet": "... субсидии из федерального бюджета, предназначенную на подготовку и проведение конкурсов, а также на организацию предоставления грантов."
+        },
+        {
+            "title": "Действующие гранты и конкурсы",
+            "url": "https://fnac.center/dejstvuyushhie-granty-i-konkursy/",
+            "date": "2025-09-05",
+            "last_updated": "2025-09-24",
+            "snippet": ""
+        },
+        {
+            "title": "Гранты и стипендии",
+            "url": "https://m.minobrnauki.gov.ru/grants/grants/?ELEMENT_ID=24228",
+            "date": "2025-09-25",
+            "last_updated": "2025-09-25",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурс \"Молодые ученые 3.0\"",
+            "url": "https://vsekonkursy.ru/konkurs-molodye-uchenye-3-0.html",
+            "date": "2025-05-15",
+            "last_updated": "2025-09-24",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурс грантов на совместные научные исследования России и стран БРИКС",
+            "url": "https://www.nstu.ru/announcements/news_more?idnews=137745",
+            "date": "2022-03-21",
+            "last_updated": "2025-05-14",
+            "snippet": ""
+        },
+        {
+            "title": "Стартовал отбор на получение грантов в рамках нацпроекта «Новые материалы и химия»",
+            "url": "https://elcode.ru/service/news/daydjest-novostey-zakonodatelstva/startoval-otbor-na-poluchenie-grantov-v-ramkah-nac",
+            "date": "2025-06-10",
+            "last_updated": "2025-08-13",
+            "snippet": "В Информации от 09.06.2025 Минпромторг России объявляет о старте конкурсного отбора на получение грантов от АНО «Агентство по технологическому развитию» в рамках нацпроекта «Новые материалы и химия» для стимулирования разработки технологических регламентов (далее – ТР) для серийного производства кри..."
+        },
+        {
+            "title": "Гранты на проведение научных исследований совместно с организациями стран БРИКС в рамках обеспечения реализации программы двух- и многостороннего научно-технологического взаимодействия",
+            "url": "https://www.dvfu.ru/science/grants/grants-ftp/granty_na_provedenie_nauchnykh_issledovaniy_sovmestno_s_organizatsiyami_stran_briks_v_ramkakh_obespecheniya_realizatsii_programmy_dvukh_i_mnogostoronnego_nauchno_tekhnologicheskogo_vzaimodeystviya/",
+            "date": "2022-03-10",
+            "last_updated": "2024-10-24",
+            "snippet": ""
+        },
+        {
+            "title": "Гранты 2025. Грантовые конкурсы",
+            "url": "https://vsekonkursy.ru/granty-2019",
+            "date": "2025-09-19",
+            "last_updated": "2025-09-24",
+            "snippet": ""
+        },
+        {
+            "title": "05.04.2022 Гранты на проведение научных исследований",
+            "url": "https://edubiotech.ru/news/91391.html",
+            "date": "2022-04-05",
+            "last_updated": "2025-02-14",
+            "snippet": "# 05.04.2022 Гранты на проведение научных исследований\n\nГранты на проведение научных исследований совместно с организациями стран БРИКС в 2022-2024 гг.\n\nМинистерство науки и высшего образования сообщает о проведении конкурсного отбора на предоставление грантов в области науки в форме субсидий из фед..."
+        },
+        {
+            "title": "Гранты",
+            "url": "https://igmapo.ru/nauka/granty",
+            "date": "2015-05-15",
+            "last_updated": "2025-09-16",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурс на лучшие многосторонние исследовательские проекты по приоритетным направлениям БРИКС, проводимый организациями - участниками Рамочной программы БРИКС в сфере науки, технологий и инноваций",
+            "url": "https://nkibrics.ru/posts/show/644bc02e62726945fa8c0200",
+            "date": "2023-04-25",
+            "last_updated": "2024-10-17",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурсы и гранты на проведение научно-исследовательских работ",
+            "url": "https://etu.ru/ru/nauchnaya-i-innovacionnaya-deyatelnost/konkursy-granty/",
+            "date": null,
+            "last_updated": "2024-07-26",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурсный отбор на предоставление грантов совместно с организациями стран СНГ и ближнего зарубежья научных исследований в рамках обеспечения реализации программы двух- и многостороннего научно-технологического взаимодействия",
+            "url": "https://research.spbstu.ru/grants/konkurs_grants_sng_25_075_61691_1_0187_2025/",
+            "date": "2025-06-16",
+            "last_updated": "2025-07-19",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурсы/Гранты",
+            "url": "https://fncdv.ru/nauchnaya-deyatelnost/konkursy-granty/",
+            "date": "2025-05-26",
+            "last_updated": "2025-09-19",
+            "snippet": ""
+        },
+        {
+            "title": "БРИКС (BRICS) (40)",
+            "url": "http://www.projects.innovbusiness.ru/PressReleaseprojects/PressReleaseList.asp?siteid=324",
+            "date": "2024-12-10",
+            "last_updated": "2025-03-24",
+            "snippet": ""
+        },
+        {
+            "title": "Гранты, конкурсы",
+            "url": "https://mgavm.ru/nauka/granty-konkursy/",
+            "date": "2023-01-01",
+            "last_updated": "2025-09-12",
+            "snippet": ""
+        },
+        {
+            "title": "Российские фонды грантовой поддержки",
+            "url": "https://www.sechenov.ru/univers/structure/department/otdel-upravleniya-innovatsionnoy-deyatelnostyu/fonds/rossiyskie.php",
+            "date": "2025-01-01",
+            "last_updated": "2025-06-16",
+            "snippet": ""
+        },
+        {
+            "title": "Актуальные конкурсы и гранты на науку",
+            "url": "https://www.susu.ru/ru/science/research/aktualnye-konkursy-i-granty-na-nauku",
+            "date": "2004-02-01",
+            "last_updated": "2025-08-20",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурс грантов с организациями стран БРИКС",
+            "url": "http://www.inter.timacad.ru/press-center/news/priem-inostrantsev-na-obuchenie-v-timiryazevku/?ELEMENT_ID=2375",
+            "date": "2019-01-01",
+            "last_updated": "2024-10-20",
+            "snippet": "# Конкурс грантов с организациями стран БРИКС"
+        },
+        {
+            "title": "Мамы-предприниматели могут побороться за грант в размере ...",
+            "url": "https://fpprt.ru/2025/mamy-predprinimateli-mogut-poborotsya-za-grant-v-razmere-500-tysyach-rublej-na-sozdanie-kosmeticheskogo-brenda/",
+            "date": "2025-09-12",
+            "last_updated": "2025-09-23",
+            "snippet": "# Мамы-предприниматели могут побороться за грант в размере 500 тысяч рублей на создание косметического бренда\n\n**Минэкономразвития России и косметическая компания ESTILAB запускают специальный трек программы «Мама-предприниматель» – «Косметический бренд с нуля». Принять участие в нем смогут девушки ..."
+        },
+        {
+            "title": "Гранты Министерства науки и высшего образования на проведение научных исследований совместно с организациями стран БРИКС в 2022-2024 гг.",
+            "url": "https://www.bsu.ru/news/26091/",
+            "date": "2022-03-01",
+            "last_updated": "2025-07-03",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурс грантов Российского научного фонда для ...",
+            "url": "https://szgmu.ru/rus/m/8812/",
+            "date": "2025-01-01",
+            "last_updated": "2025-09-17",
+            "snippet": ""
+        },
+        {
+            "title": "Актуальные грантовые возможности российских институтов развития: лето 2022",
+            "url": "https://www.youtube.com/watch?v=7fLGFotLfWc",
+            "date": null,
+            "last_updated": "2024-12-09",
+            "snippet": ""
+        },
+        {
+            "title": "Конкурсный отбор на предоставление грантов в области ...",
+            "url": "https://research.spbstu.ru/grants/konkurs_shos_2025_shifr_25_075_61691_1_0120/",
+            "date": "2025-06-16",
+            "last_updated": "2025-09-18",
+            "snippet": ""
+        },
+        {
+            "title": "Call for projects Russia",
+            "url": "https://www.biocodexmicrobiotafoundation.com/national-research-grant/call-projects-russia",
+            "date": "2023-10-01",
+            "last_updated": "2025-01-17",
+            "snippet": ""
+        },
+        {
+            "title": "Определены победители десятого конкурса программы ...",
+            "url": "https://megagrant.ru/media/news/opredeleny-pobediteli-desyatogo-konkursa-programmy-megagrantov/",
+            "date": "2024-05-15",
+            "last_updated": "2025-09-03",
+            "snippet": ""
+        },
+        {
+            "title": "участниками Рамочной программы БРИКС в сфере ...",
+            "url": "https://www.rfbr.ru/contests/announces/1936",
+            "date": "2021-04-07",
+            "last_updated": "2025-09-12",
+            "snippet": ""
+        }
+    ],
+    "object": "chat.completion",
+    "choices": [
+        {
+            "index": 0,
+            "finish_reason": "stop",
+            "message": {
+                "role": "assistant",
+                "content": "Вот подборка **актуальных грантов для проектов в сфере косметики, искусственного интеллекта и клинических исследований в России** (не менее 10 уникальных опций) и в странах БРИКС. Краткое описание и ссылки (в большинстве случаев на страницы конкурсов или материалы организаций):\n\n---\n\n### **Россия**\n\n#### 1. Грантовый конкурс Минобрнауки России на крупные научные проекты (2024-2026)\n- **Область**: медицина, биотехнологии, ИИ, новые материалы, IT.\n- **Размер:** до 100 млн руб. в год, срок — 3 года с возможным продлением до 2 лет.\n- **Подходит для**: разработок в области искусственного интеллекта, клинических исследований и биотехнологий, которые могут включать косметику[9].\n- **Ссылка**: minobrnauki.gov.ru/grants/grants/\n\n#### 2. Президентские гранты\n- **Область**: поддержка социальных проектов, включая науку, просвещение, здравоохранение.\n- **Размер:** варьируется, рассмотрение проектов по критериям социальной значимости и инновационности.\n- **Применимость:** возможны заявки для проектов в области клинических исследований, медико-биологических разработок, экосреды, развивающих ИИ[7][2].\n- **Ссылка**: президентскиегранты.рф\n\n#### 3. Российский научный фонд (РНФ) — конкурс проектов 2024-2025\n- **Область:** фундаментальные и прикладные исследования, в том числе в медицине, биологии, ИТ и ИИ.\n- **Тип проектов:** персональные, групповые, междисциплинарные, до 6 млн руб./год[5].\n- **Ссылка**: rscf.ru/contests/\n\n#### 4. Фонд содействия инновациям (\"Бортник\") — программы \"УМНИК\", \"СТАРТ\", \"Кооперация\"\n- **Тематика:** внедрение ИИ, создание инновационных продуктов, в том числе для медицины и косметики.\n- **Размер:** УМНИК — до 500 тыс. руб.; СТАРТ — до 4 млн руб.\n- **Ссылка:** фонд-инноваций.рф / в списке [6].\n\n#### 5. Минпромторг России — поддержка проектов по медицинским технологиям\n- **Тематика:** отечественные технологии, ИИ в здравоохранении, медицинские изделия и препараты.\n- **Подходит для:** цифровых и медицинских решений для косметических компаний.\n- **Ссылка на объявления конкурсов:** t-j.ru, goodstartup.ru[3][6].\n\n#### 6. Российская венчурная компания/форум — финансирование R&D\n- **Темы:** технологическое предпринимательство, ИИ, медицинские стартапы, новые материалы.\n- **Максимальный грант:** индивидуально, часто до 20-30 млн руб.\n- **Ссылка:** по материалам Российского венчурного форума, венчурных сборников[8].\n\n#### 7. Фонд «Сколково» — поддержка стартапов\n- **Тематика:** ИИ, биомедицинские и биотехнологии, новые материалы.\n- **Формы поддержки:** гранты, акселераторы, экспертное сопровождение. Подходит для проектов по клиническим исследованиям и цифровой косметике[6].\n- **Ссылка:** sk.ru, goodstartup.ru.\n\n#### 8. Гранты по программе «Приоритет 2030»\n- **Область:** развитие научных экосистем в университетах, в том числе ИИ, биомедицина.\n- **Охватывают:** внедрение ИИ в медицине, клинические исследования, экосреду.\n- **Ссылка:** goodstartup.ru[6].\n\n#### 9. Гранты региональных фондов поддержки науки\n- **География:** Москва, Санкт-Петербург, Татарстан, Новосибирск и другие.\n- **Форматы:** технологические и исследовательские проекты в сфере косметики, медицины и ИИ.\n- **Поиск:** через сайты правительств регионов, goodstartup.ru[6].\n\n#### 10. Программы РВОC/НИИ (например, Московский инновационный кластер)\n- **Область:** внедрение цифровых технологий, медицинские и косметические инновации.\n- **Можно найти**: мосинновация.рф, goodstartup.ru[6].\n\n#### 11. Гранты Федерального агентства по науке и инновациям\n- **Тематика:** R&D в биомедицине, ИИ для анализов, косметика с цифровым сопровождением.\n- **Ссылка:** minobrnauki.gov.ru[1].\n\n\n---\n\n### **BRICS**\n\n#### 1. Гранты Минобрнауки РФ для проектов с организациями стран БРИКС\n- **Форма:** совместные проекты с вузами и научными организациями стран БРИКС.\n- **Темы:** ИИ для медицины (big data, клинические исследования), экологические технологии, биомедицина, инновации и R&D в смежных областях.\n- **Важно:** допускаются проекты на стыке медицины, ИИ и экологии — например, анализ больших данных для персонализированной медицины, в т.ч. для клинических исследований косметических средств[10].\n- **Ссылка:** nkibrics.ru/posts/show/623ae2d06272690691ab0100\n\n#### 2. Консорциум BRICS STI Framework Programme (BRICS-STI)\n- **Форма:** международные научно-исследовательские гранты по ключевым тематикам (заявки — совместные консорциумы).\n- **Сферы:** биотехнологии, медицина, устойчивое развитие, клинические исследования с ИИ-компонентом.\n- **Ссылка:** bsf.org.bricstimes.online (обычно анонсируется раз в 1-2 года).\n\n#### 3. Национальные грантовые программы каждой страны БРИКС\n- **Подход:** участвовать через местных партнеров по направлениям: инновации в косметике, ИИ в медицине.\n- **Кратко:** поиск — через национальные сайты поддержки науки: CNPq (Бразилия), DST (Индия), NRF (ЮАР), NSFC (Китай).\n\n---\n\n**Важно:**  \n- Рекомендуется уточнять сроки и условия на сайтах организаторов, так как некоторые конкурсы бывают раз в год/полгода, а требования и критерии обновляются.\n- Большинство программ требует участия либо научных организаций, либо предприятий, совместно с партнерами (в т.ч. зарубежными — для BRICS)[9][10].\n\n---\n\n**Если нужны прямые ссылки на сайты или технические детали по какому-то конкретному конкурсу, уточните номер интересующего гранта.**"
+            },
+            "delta": {
+                "role": "assistant",
+                "content": ""
+            }
+        }
+    ]
+}
