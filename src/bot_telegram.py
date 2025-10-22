@@ -67,7 +67,7 @@ def main():
 
     # JobQueue можно настроить через post_init
     async def on_startup(app: Application):
-        app.job_queue.run_repeating(periodic_task, interval=5 * 60)
+        app.job_queue.run_repeating(periodic_task, interval=14 * 24 * 60 * 60, first = 5)
 
     app.post_init = on_startup
 

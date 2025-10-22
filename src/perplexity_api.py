@@ -1,3 +1,4 @@
+import datetime
 import os
 import json
 import httpx
@@ -33,6 +34,7 @@ async def get_response() -> str:
         resp = await client.post(url, headers=headers, json=payload)
         resp.raise_for_status()
         data = resp.json()
+        print(datetime.datetime.now())
 
         save_raw_json(data)
 
